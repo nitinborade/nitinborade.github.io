@@ -75,11 +75,16 @@
         focusSummary.textContent = summaryMap[focus] || summaryMap.all;
       }
 
-      // Highlight/dim project cards, timeline blocks, and skills
+      // Highlight matching project cards, timeline blocks, and skills without disabling non-matches
       document.querySelectorAll('[data-tracks]').forEach((el) => {
-        const tracks = (el.getAttribute('data-tracks') || '').split(' ');
-        const match = focus === 'all' || tracks.includes(focus);
-        el.classList.toggle('dimmed', !match);
+        if (focus === 'all') {
+          el.classList.remove('dimmed', 'highlighted');
+        } else {
+          const tracks = (el.getAttribute('data-tracks') || '').split(' ');
+          const match = tracks.includes(focus);
+          el.classList.toggle('dimmed', !match);
+          el.classList.toggle('highlighted', match);
+        }
       });
 
       document.querySelectorAll('.skill-pill').forEach((pill) => {

@@ -505,10 +505,26 @@ h1 {
 }
 
 .project-card.dimmed,
-.timeline-item.dimmed,
-.phase-block.dimmed,
+.timeline-item.dimmed {
+  opacity: 0.88;
+}
+
+.phase-block.dimmed {
+  opacity: 0.78;
+}
+
 .skill-pill.dimmed {
-  opacity: 0.42;
+  opacity: 0.62;
+}
+
+.project-card.highlighted,
+.timeline-item.highlighted .timeline-card {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent-soft), var(--shadow);
+}
+
+.phase-block.highlighted {
+  border-top-color: var(--border-strong);
 }
 
 .skill-pill.highlighted {
