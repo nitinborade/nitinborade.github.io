@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nitin Borade — Senior Full-Stack Developer (Angular · PHP · ASP.NET)</title>
+  <meta name="description" content="Portfolio of Nitin Borade, Senior Full-Stack Software Developer with 7.5+ years of experience building enterprise web applications in Angular, PHP, ASP.NET Web API, and NestJS." />
+  <meta property="og:title" content="Nitin Borade — Senior Full-Stack Software Developer" />
+  <meta property="og:description" content="7.5+ years building enterprise SaaS Web POS platforms (400+ golf courses), REST APIs, and full-stack web apps with Angular, PHP, ASP.NET, and NestJS." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%2338bdf8'%3ENB%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem('nb-theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Nitin Borade Home">
+        <span class="brand-mark">&lt;NB /&gt;</span>
+        <span class="brand-name">Nitin Borade</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Case Studies</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark or light theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn-primary btn-sm" href="assets/Nitin_Borade_Resume.pdf" download="Nitin_Borade_Resume.pdf">
+          Resume PDF
+        </a>
+
+        <button class="icon-btn mobile-toggle" id="mobileMenuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Senior Angular · PHP · Full-Stack Roles (Pune &amp; Remote)</span>
+          </div>
+
+          <h1>
+            Architecting scalable web products across
+            <span class="gradient-text">Angular, PHP &amp; .NET</span>
+          </h1>
+
+          <p class="hero-lead">
+            I'm <strong>Nitin Borade</strong> — a Full-Stack Software Developer with
+            <strong>7.5+ years</strong> of experience building enterprise SaaS platforms,
+            reusable Angular UI systems, and production REST APIs powering
+            <strong>400+ golf courses</strong> and government networks, while leading a 3-person team.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#experience">View Experience</a>
+            <a class="btn btn-secondary" href="assets/Nitin_Borade_Resume.pdf" download="Nitin_Borade_Resume.pdf">
+              Download Resume
+            </a>
+            <button class="btn btn-ghost" type="button" data-copy="nitinborade432@gmail.com">
+              Copy Email
+            </button>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/nitinborade" target="_blank" rel="noopener noreferrer">
+              LinkedIn ↗
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/nitinborade" target="_blank" rel="noopener noreferrer">
+              GitHub ↗
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>📍 Pune, Maharashtra, India</span>
+            <span>⏱ Notice Period: 60 Days</span>
+            <span>🎓 M.Sc. Computer Science</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Engineering Snapshot">
+          <div class="card-header-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="mono-label">engineering-snapshot.json</span>
+          </div>
+          <div class="snapshot-body">
+            <div class="snapshot-row">
+              <span class="snap-key">Current Role</span>
+              <span class="snap-val">Software Developer &amp; Team Lead @ Define Labs</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snap-key">Primary Stack</span>
+              <span class="snap-val">Angular 15 · TypeScript · PHP (CodeIgniter) · ASP.NET Web API</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snap-key">Additional Stack</span>
+              <span class="snap-val">Node.js · NestJS · Laravel · MySQL · SQL Server · Ubuntu</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snap-key">AI Workflow</span>
+              <span class="snap-val">GitHub Copilot &amp; Claude Code (~20–40% faster sprint delivery)</span>
+            </div>
+            <div class="metrics-mini">
+              <div class="metric-box">
+                <strong>400+</strong>
+                <span>Golf Courses</span>
+              </div>
+              <div class="metric-box">
+                <strong>100+</strong>
+                <span>Client Iframes</span>
+              </div>
+              <div class="metric-box">
+                <strong>10+</strong>
+                <span>Angular Modules</span>
+              </div>
+              <div class="metric-box">
+                <strong>7.5+ yrs</strong>
+                <span>Experience</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Role Focus Switcher -->
+    <section class="focus-strip" aria-label="Recruiter Role Filter">
+      <div class="container focus-inner">
+        <div class="focus-label">
+          <span class="mono-tag">RECRUITER VIEW</span>
+          <p id="focusSummary">Showing complete full-stack experience across Angular, PHP, ASP.NET, and NestJS.</p>
+        </div>
+        <div class="focus-buttons" role="tablist" aria-label="Filter portfolio by target role">
+          <button class="focus-btn active" type="button" data-focus="all" role="tab" aria-selected="true">All Full-Stack</button>
+          <button class="focus-btn" type="button" data-focus="angular" role="tab" aria-selected="false">Angular / Frontend</button>
+          <button class="focus-btn" type="button" data-focus="php" role="tab" aria-selected="false">PHP / Backend</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience Timeline -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">CAREER TIMELINE</span>
+          <h2>Work Experience</h2>
+          <p>7.5+ years of progressive ownership from government PHP systems to full-stack Angular &amp; API team leadership.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item" data-tracks="angular php">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Software Developer — Define Labs Pvt Ltd</h3>
+                  <p class="timeline-meta">Pune, Maharashtra · Remote · Full-time</p>
+                </div>
+                <span class="date-pill">Aug 2021 – Present</span>
+              </div>
+
+              <div class="phase-block" data-tracks="angular">
+                <h4>Current Focus (Jan 2025 – Present): Angular Architecture &amp; Team Leadership</h4>
+                <ul>
+                  <li>Designed reusable Angular base components and UI architecture for an enterprise golf Web POS used by <strong>400+ golf courses</strong>, reused across <strong>10+ modules</strong>.</li>
+                  <li>Contributed to upgrading the POS application from <strong>Angular 10 to Angular 15</strong>.</li>
+                  <li>Built Angular modules for member services, facility management, memberships, vouchers, event bookings, multi-mode POS payment screens, real-time financial tracking, and admin reports.</li>
+                  <li>Manage a <strong>3-person team (2 developers, 1 QA)</strong>, handling Jira ticket tracking, Angular &amp; ASP.NET code reviews, PHP merges, and production deployments on Ubuntu servers.</li>
+                  <li>Introduced <strong>GitHub Copilot</strong> and <strong>Claude Code</strong> into daily engineering workflows, accelerating sprint delivery by ~20–40%.</li>
+                </ul>
+              </div>
+
+              <div class="phase-block" data-tracks="php">
+                <h4>Earlier Focus (Aug 2021 – Dec 2024): Backend APIs, PHP &amp; Linux Ops</h4>
+                <ul>
+                  <li>Built the PHP API manager powering the booking engine for <strong>400+ golf courses</strong> (embedded via iframes on <strong>100+ client sites</strong>) and set up <strong>Reserve with Google</strong> ("Book online" redirect) integration for <strong>Club Caddie</strong> business profiles.</li>
+                  <li>Built REST APIs in <strong>ASP.NET Web API</strong> for portal operations, real-time data sync, memberships, vouchers, and payment workflows.</li>
+                  <li>Built and maintained the <strong>PHP (CodeIgniter)</strong> member portal with authentication and user management, and administered Ubuntu Linux servers.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-tracks="php">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>PHP Developer — R &amp; R Trading Solutions</h3>
+                  <p class="timeline-meta">Thane, Maharashtra · Hybrid · Full-time</p>
+                </div>
+                <span class="date-pill">Jun 2019 – Jul 2021</span>
+              </div>
+              <ul>
+                <li>Delivered a centralized PHP system for the <strong>Chief Conservator of Forests (CCF), Pune</strong> (Maharashtra Forest Department), connecting 5 division offices and Range Forest Officer (RFO) networks.</li>
+                <li>Designed a multi-level hierarchical MySQL database providing real-time tracking of plantation works, funds and budgets, forest offences, and staff reports.</li>
+                <li>Delivered a centralized PHP application for the <strong>Social Welfare (Samaj Kalyan) Department</strong> at Konkan Bhavan, Navi Mumbai, managing scheme applications, beneficiaries, hostels, and fund disbursement.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies & Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">SELECTED WORK</span>
+          <h2>Case Studies &amp; Production Systems</h2>
+          <p>Click any project to inspect its system architecture, responsibilities, and measurable outcomes.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-tracks="angular php">
+            <div class="project-top">
+              <span class="badge badge-accent">Enterprise SaaS · Define Labs</span>
+              <span class="project-scale">400+ Golf Courses</span>
+            </div>
+            <h3>Enterprise Golf Web POS &amp; Booking Engine (Club Caddie)</h3>
+            <p>
+              Reusable Angular 15 UI architecture spanning 10+ modules, paired with a PHP booking-engine API manager embedded across 100+ client sites, Reserve with Google integration, and ASP.NET Web API real-time sync.
+            </p>
+            <ul class="project-highlights">
+              <li>Led Angular 10 → Angular 15 migration and base UI component architecture</li>
+              <li>Set up Reserve with Google ("Book online" redirect) for Club Caddie business profiles alongside 100+ iframe integrations</li>
+              <li>Managed 3-person team (2 devs, 1 QA), PHP merges &amp; Ubuntu deployments</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-tag">Angular 15</span>
+              <span class="tech-tag">RxJS</span>
+              <span class="tech-tag">PHP (CodeIgniter)</span>
+              <span class="tech-tag">ASP.NET Web API</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-secondary btn-sm view-arch-btn" type="button" data-project="golf-pos">
+                View Architecture →
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-tracks="angular">
+            <div class="project-top">
+              <span class="badge">Personal Project</span>
+              <span class="project-scale">Full-Stack TypeScript</span>
+            </div>
+            <h3>Mock Test Portal (MPSC, Talathi &amp; Police Bharti)</h3>
+            <p>
+              End-to-end exam preparation platform built for competitive exam aspirants with dedicated student test-taking flows, admin management, and Razorpay payment processing.
+            </p>
+            <ul class="project-highlights">
+              <li>Full-stack TypeScript architecture with Angular frontend and NestJS backend</li>
+              <li>Structured MySQL database for exams, questions, attempts, and users</li>
+              <li>Integrated Razorpay payment flows for paid test packages</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-tag">Angular</span>
+              <span class="tech-tag">NestJS</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Razorpay</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-secondary btn-sm view-arch-btn" type="button" data-project="mock-test">
+                View Architecture →
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-tracks="php">
+            <div class="project-top">
+              <span class="badge">Freelance · End-to-End</span>
+              <span class="project-scale">Ahilyanagar Hospital</span>
+            </div>
+            <h3>Hospital Management System</h3>
+            <p>
+              Independently architected and delivered a complete clinical and administrative web platform covering daily hospital operations from registration to billing and diagnostics.
+            </p>
+            <ul class="project-highlights">
+              <li>Built patient registration, OPD, IPD, pharmacy, and lab modules</li>
+              <li>Designed relational MySQL schema, billing &amp; payment tracking</li>
+              <li>Implemented role-based user access and hospital admin reporting dashboards</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">CodeIgniter</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">HTML / CSS / JS</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-secondary btn-sm view-arch-btn" type="button" data-project="hms">
+                View Architecture →
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-tracks="php">
+            <div class="project-top">
+              <span class="badge">GovTech · R &amp; R Trading Solutions</span>
+              <span class="project-scale">Multi-Division Hierarchy</span>
+            </div>
+            <h3>Government Hierarchical Tracking Systems</h3>
+            <p>
+              Centralized PHP platforms for Maharashtra Forest Department (CCF Pune) and Social Welfare (Samaj Kalyan) Department (Konkan Bhavan, Navi Mumbai).
+            </p>
+            <ul class="project-highlights">
+              <li>Connected 5 Forest Division offices and Range Forest Officer (RFO) networks</li>
+              <li>Multi-level hierarchical DB aggregating plantation, budget &amp; offence data</li>
+              <li>Managed scheme applications, beneficiaries, hostels &amp; fund disbursement</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-tag">Core PHP</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">jQuery / AJAX</span>
+              <span class="tech-tag">Hierarchical SQL</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-secondary btn-sm view-arch-btn" type="button" data-project="govtech">
+                View Architecture →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">TECH STACK</span>
+          <h2>Technical Skills &amp; Verified Assessments</h2>
+          <p>Production technologies across frontend architecture, multi-backend APIs, databases, and Linux/cloud deployment.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card" data-tracks="angular">
+            <h3>Frontend Architecture</h3>
+            <div class="pill-wrap">
+              <span class="skill-pill" data-track="angular">Angular 15</span>
+              <span class="skill-pill" data-track="angular">TypeScript</span>
+              <span class="skill-pill" data-track="angular">RxJS</span>
+              <span class="skill-pill" data-track="angular">JavaScript</span>
+              <span class="skill-pill" data-track="angular">HTML5</span>
+              <span class="skill-pill" data-track="angular">CSS3</span>
+              <span class="skill-pill" data-track="php">jQuery</span>
+              <span class="skill-pill" data-track="php">AJAX</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-tracks="php angular">
+            <h3>Backend &amp; APIs</h3>
+            <div class="pill-wrap">
+              <span class="skill-pill" data-track="php">PHP</span>
+              <span class="skill-pill" data-track="php">CodeIgniter</span>
+              <span class="skill-pill" data-track="php">Laravel</span>
+              <span class="skill-pill" data-track="angular">ASP.NET Web API</span>
+              <span class="skill-pill" data-track="angular">ASP.NET MVC (C#)</span>
+              <span class="skill-pill" data-track="angular">Node.js</span>
+              <span class="skill-pill" data-track="angular">NestJS</span>
+              <span class="skill-pill" data-track="core">RESTful APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-tracks="php angular">
+            <h3>Databases &amp; Integrations</h3>
+            <div class="pill-wrap">
+              <span class="skill-pill" data-track="core">MySQL</span>
+              <span class="skill-pill" data-track="angular">Microsoft SQL Server</span>
+              <span class="skill-pill" data-track="core">SQL</span>
+              <span class="skill-pill" data-track="core">Razorpay Payments</span>
+              <span class="skill-pill" data-track="php">Iframe Integrations</span>
+              <span class="skill-pill" data-track="core">JSON</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-tracks="angular php">
+            <h3>Cloud, Servers &amp; AI Delivery</h3>
+            <div class="pill-wrap">
+              <span class="skill-pill" data-track="core">Ubuntu Linux</span>
+              <span class="skill-pill" data-track="core">AWS (EC2)</span>
+              <span class="skill-pill" data-track="core">Git &amp; Bitbucket</span>
+              <span class="skill-pill" data-track="core">Jira</span>
+              <span class="skill-pill" data-track="core">GitHub Copilot</span>
+              <span class="skill-pill" data-track="core">Claude Code</span>
+              <span class="skill-pill" data-track="core">Code Review &amp; Mentoring</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="assessment-banner">
+          <div>
+            <span class="mono-tag">LINKEDIN SKILL ASSESSMENTS PASSED (9)</span>
+            <p>PHP · Amazon Web Services (AWS) · Core PHP · HTML · CSS · JavaScript · MySQL · Git · jQuery</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">CREDENTIALS</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card">
+            <span class="date-pill">2019 – 2021</span>
+            <h3>Master of Science (M.Sc), Computer Science</h3>
+            <p>Mamasaheb Mohol College, Pune</p>
+            <span class="edu-note">Completed while working full-time as a software developer</span>
+          </div>
+          <div class="edu-card">
+            <span class="date-pill">2016 – 2019</span>
+            <h3>Bachelor of Science (B.Sc), Computer Science</h3>
+            <p>New Arts, Commerce and Science College, Ahilyanagar</p>
+            <span class="edu-note">Core computer science &amp; software engineering foundation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker">LET'S CONNECT</span>
+          <h2>Open to Senior Full-Stack, Angular &amp; PHP Opportunities</h2>
+          <p>
+            Looking for challenging roles in <strong>Pune (On-site / Hybrid)</strong> or <strong>Remote</strong> where I can contribute across frontend architecture, backend APIs, and team delivery.
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <div class="contact-value">
+                <a href="mailto:nitinborade432@gmail.com">nitinborade432@gmail.com</a>
+                <button class="mini-copy" type="button" data-copy="nitinborade432@gmail.com">Copy</button>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Phone</span>
+              <div class="contact-value">
+                <a href="tel:+918007209170">+91 80072 09170</a>
+                <button class="mini-copy" type="button" data-copy="+91 80072 09170">Copy</button>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">LinkedIn</span>
+              <div class="contact-value">
+                <a href="https://www.linkedin.com/in/nitinborade" target="_blank" rel="noopener noreferrer">linkedin.com/in/nitinborade ↗</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">GitHub</span>
+              <div class="contact-value">
+                <a href="https://github.com/nitinborade" target="_blank" rel="noopener noreferrer">github.com/nitinborade ↗</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Availability</span>
+              <div class="contact-value">Pune / Remote · 60-Day Notice Period</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3>Send a Quick Message</h3>
+          <p class="form-sub">Opens a pre-filled email draft in your mail app.</p>
+          <label>
+            <span>Your Name</span>
+            <input type="text" id="senderName" placeholder="Recruiter / Hiring Manager Name" required />
+          </label>
+          <label>
+            <span>Company / Role</span>
+            <input type="text" id="senderRole" placeholder="e.g., Senior Angular / PHP Developer at Company" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea id="senderMessage" rows="4" placeholder="Share role details, location/remote mode, or interview slot..." required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Compose Email to Nitin →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="yearNow"></span> Nitin Borade · Built with clean HTML, CSS &amp; JavaScript</p>
+      <div class="footer-links">
+        <a href="assets/Nitin_Borade_Resume.pdf" download="Nitin_Borade_Resume.pdf">Resume</a>
+        <a href="https://www.linkedin.com/in/nitinborade" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/nitinborade" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Architecture Modal -->
+  <div class="modal-backdrop" id="archModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">✕</button>
+      <span class="badge badge-accent" id="modalBadge">Case Study</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="arch-flow" id="modalFlow" aria-label="Architecture Flow"></div>
+
+      <div class="modal-details">
+        <div>
+          <h4>Engineering Ownership</h4>
+          <ul id="modalBullets"></ul>
+        </div>
+        <div>
+          <h4>Tech Stack</h4>
+          <div class="pill-wrap" id="modalTags"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
