@@ -484,6 +484,10 @@ h1 {
   gap: 1.4rem;
 }
 
+.project-card-wide {
+  grid-column: 1 / -1;
+}
+
 .project-card {
   display: flex;
   flex-direction: column;
@@ -993,6 +997,10 @@ h1 {
   .edu-grid,
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-card-wide {
+    grid-column: auto;
   }
 }
 

@@ -166,6 +166,24 @@
         'Delivered scheme application, beneficiary, hostel, and fund disbursement tracking for Samaj Kalyan (Konkan Bhavan).'
       ],
       tags: ['Core PHP', 'MySQL', 'Hierarchical DB Design', 'JavaScript', 'jQuery', 'AJAX']
+    },
+    quickpick: {
+      badge: 'AI-Built Case Study · Android + Serverless',
+      title: 'QuickPick — Driver Assistant App & Serverless Admin Platform',
+      summary: 'End-to-end mobile product built with AI-assisted development to help drivers filter trips, get voice alerts in their preferred language, and run on a zero-cost serverless backend.',
+      flow: [
+        'Kotlin Android App (EN / HI / MR + Voice)',
+        'Device-Bound Auth & Preferences',
+        'Google Apps Script Web App API',
+        'Google Sheets DB & Admin Panel'
+      ],
+      bullets: [
+        'Built with AI-assisted development workflows from architecture and UI design to CI/CD release automation.',
+        'Designed for drivers: minimum fare controls, preferred drop-area filters, pickup distance limits, and instant voice alerts in English, Hindi, and Marathi.',
+        'Implemented device-bound sign-in, live subscription checks, and automated GitHub Actions signed APK builds.',
+        'Managed the entire backend with Google Apps Script and Google Sheets—handling user management, payment & plan activation dialogs, dynamic app rules, and usage stats with zero server hosting fees.'
+      ],
+      tags: ['Kotlin (Android)', 'Google Apps Script', 'Google Sheets', 'REST API', 'GitHub Actions', 'AI-Assisted Dev']
     }
   };
 
