@@ -102,6 +102,24 @@
 
   // Architecture Modal Data
   const projectDetails = {
+    switchlyx: {
+      badge: 'AI-Built Case Study · Kotlin + Gemini + Serverless',
+      title: 'SwitchLyx — Personal AI Career & Job-Switch Assistant',
+      summary: 'End-to-end AI-assisted mobile assistant uniting a native Kotlin Android client, serverless Google Apps Script REST API, Google Sheets database, and Gemini API for automated job scanning, fit scoring, and interview prep.',
+      flow: [
+        'Kotlin Android App (Local Cache & Share Target)',
+        'Google Apps Script API (Parallel Sources Scanner)',
+        'Gemini AI (Batch Scoring & Sheet CRUD)',
+        'Google Sheets DB (Jobs · Sources · StudyLog · Chat)'
+      ],
+      bullets: [
+        'Built a Sheet-driven job scanner (Sources tab) using parallel UrlFetchApp.fetchAll() requests across Remotive, Arbeitnow, Jobicy, Himalayas, We Work Remotely, RemoteOK, Working Nomads, and Greenhouse ATS boards, plus generic JSON/RSS & token support.',
+        'Integrated Gemini API for one-call batch job fit evaluation against verified profile RAG and conversational Sheet actions across Jobs, Sources, and StudyLog.',
+        'Engineered zero-waste mobile caching (SharedPreferences + session flags) so tab/Settings switches use zero extra API calls, alongside local filters, custom Match & Apply sheet, Android Share-to-Score target, and Quiz Me study flows.',
+        'Implemented salted SHA-256 token login, daily Apps Script triggers, reboot-safe local study alarms, and automated GitHub Actions APK builds.'
+      ],
+      tags: ['Kotlin (Android)', 'Gemini API', 'Google Apps Script', 'Google Sheets', 'UrlFetchApp.fetchAll', 'GitHub Actions', 'AI-Assisted Dev']
+    },
     'golf-pos': {
       badge: 'Enterprise SaaS · Club Caddie (Define Labs)',
       title: 'Enterprise Golf Web POS & Booking Engine (Club Caddie)',
