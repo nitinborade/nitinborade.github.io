@@ -110,11 +110,13 @@ ul {
   background: var(--accent-soft);
   color: var(--accent);
   border: 1px solid var(--border-strong);
+  white-space: nowrap;
 }
 
 .brand-name {
   font-size: 1rem;
   letter-spacing: -0.02em;
+  white-space: nowrap;
 }
 
 .nav-links {
@@ -542,10 +544,12 @@ h1 {
 }
 
 .badge {
+  display: inline-block;
+  max-width: 100%;
   font-size: 0.76rem;
   font-weight: 600;
   padding: 0.25rem 0.65rem;
-  border-radius: 999px;
+  border-radius: 14px;
   border: 1px solid var(--border);
   color: var(--text-muted);
 }
@@ -1040,5 +1044,61 @@ h1 {
 
   .nav-links.open {
     display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-inner {
+    gap: 0.45rem;
+  }
+
+  .brand {
+    gap: 0.45rem;
+    min-width: 0;
+  }
+
+  .brand-mark {
+    font-size: 0.78rem;
+    padding: 0.22rem 0.45rem;
+  }
+
+  .brand-name {
+    font-size: 0.92rem;
+  }
+
+  .nav-actions {
+    gap: 0.4rem;
+    flex-shrink: 0;
+  }
+
+  .nav-actions .btn-sm {
+    white-space: nowrap;
+    padding: 0.44rem 0.68rem;
+    font-size: 0.8rem;
+  }
+
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .modal-dialog {
+    padding: 1.25rem;
+  }
+
+  .modal-dialog .badge {
+    margin-right: 2.25rem;
+  }
+
+  .arch-flow {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .flow-arrow {
+    align-self: center;
+    transform: rotate(90deg);
+    line-height: 1;
   }
 }
