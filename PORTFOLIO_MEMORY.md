@@ -32,7 +32,7 @@ This file preserves the full context of **Nitin Borade's Portfolio Website** so 
      - Enterprise Golf Web POS & Booking Engine (Club Caddie)
      - Mock Test Portal (Angular, NestJS, Node.js, MySQL, Razorpay)
      - Government Hierarchical Tracking Systems (CCF Pune & Samaj Kalyan)
-  6. **Technical Skills (`#skills`):** Categorized pills + 9 Passed LinkedIn Skill Assessments (`PHP`, `AWS`, `Core PHP`, `HTML`, `CSS`, `JavaScript`, `MySQL`, `Git`, `jQuery`).
+  6. **Technical Skills (`#skills`):** Categorized pills (including `Google Antigravity` alongside `GitHub Copilot` and `Claude Code`) + 9 Passed LinkedIn Skill Assessments (`PHP`, `AWS`, `Core PHP`, `HTML`, `CSS`, `JavaScript`, `MySQL`, `Git`, `jQuery`).
   7. **Education (`#education`):** M.Sc Computer Science (Mamasaheb Mohol College, Pune, 2019–2021 while working full-time) & B.Sc Computer Science (Ahilyanagar, 2016–2019).
   8. **Contact (`#contact`):** Email (`nitinborade432@gmail.com`), Phone (`+91 80072 09170`), LinkedIn, GitHub, Pune/Remote + 60-Day Notice Period, and `mailto:` quick message form.
 

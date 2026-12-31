@@ -118,7 +118,7 @@
         'Engineered zero-waste mobile caching (SharedPreferences + session flags) so tab/Settings switches use zero extra API calls, alongside local filters, custom Match & Apply sheet, Android Share-to-Score target, and Quiz Me study flows.',
         'Implemented salted SHA-256 token login, daily Apps Script triggers, reboot-safe local study alarms, and automated GitHub Actions APK builds.'
       ],
-      tags: ['Kotlin (Android)', 'Gemini API', 'Google Apps Script', 'Google Sheets', 'UrlFetchApp.fetchAll', 'GitHub Actions', 'AI-Assisted Dev']
+      tags: ['Kotlin (Android)', 'Gemini API', 'Google Apps Script', 'Google Sheets', 'UrlFetchApp.fetchAll', 'GitHub Actions', 'Google Antigravity']
     },
     'golf-pos': {
       badge: 'Enterprise SaaS · Club Caddie (Define Labs)',
@@ -206,7 +206,7 @@
         'Implemented device-bound sign-in, live subscription checks, and automated GitHub Actions signed APK builds.',
         'Managed the entire backend with Google Apps Script and Google Sheets—handling user management, payment & plan activation dialogs, dynamic app rules, and usage stats with zero server hosting fees.'
       ],
-      tags: ['Kotlin (Android)', 'Google Apps Script', 'Google Sheets', 'REST API', 'GitHub Actions', 'AI-Assisted Dev']
+      tags: ['Kotlin (Android)', 'Google Apps Script', 'Google Sheets', 'REST API', 'GitHub Actions', 'Google Antigravity']
     }
   };
 
